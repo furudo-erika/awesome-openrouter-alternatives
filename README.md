@@ -79,6 +79,10 @@ catalog, but still prefer to keep application code in the OpenAI SDK shape. It
 is a practical candidate for app teams that want dashboard-driven routing
 instead of running proxy infrastructure themselves.
 
+### OpenCheap
+
+[OpenCheap](https://opencheap.si) is a hosted OpenAI-compatible router. You pick the model; each request is sent to the cheapest healthy provider of that exact model, with automatic failover. A comparison with OpenRouter is at https://opencheap.si/compare/openrouter-alternatives.
+
 ### Vercel AI Gateway
 
 [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) gives Vercel users a
