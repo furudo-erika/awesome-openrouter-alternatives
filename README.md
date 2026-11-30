@@ -45,6 +45,7 @@ This list favors tools that meet at least one of these criteria:
 | [Requesty](https://docs.requesty.ai/) | Hosted model router | A broad hosted catalog with caching, analytics, and optimization |
 | [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | Hosted gateway | Vercel and AI SDK apps that want one endpoint for multiple providers |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Hosted control plane | Teams already using Cloudflare for rate limits, cache, logs, retries, and fallback |
+| [Qora API](https://qoraapi.com/) | Hosted API relay (reseller) | One OpenAI- and Anthropic-compatible key for 350+ models (GPT, Claude, Gemini, Grok, DeepSeek) with pay-as-you-go pricing below official list prices |
 | [LiteLLM](https://docs.litellm.ai/) | Open-source proxy | Self-hosted OpenAI-compatible routing across many LLM providers |
 | [Portkey AI Gateway](https://portkey.ai/docs/product/ai-gateway) | Hosted and open-source gateway | Production routing, guardrails, virtual keys, budgets, retries, and load balancing |
 | [Helicone AI Gateway](https://docs.helicone.ai/gateway/overview) | Hosted and open-source gateway | Unified routing with observability-first LLM logging |
@@ -113,6 +114,22 @@ OpenRouter.
 Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
+
+### Qora API
+
+[Qora API](https://qoraapi.com/docs) is a hosted relay (reseller) that exposes
+350+ models, including GPT, Claude, Gemini, Grok, DeepSeek, Qwen, and GLM,
+through one key. It offers an OpenAI-compatible endpoint at
+`https://qoraapi.com/v1` and an Anthropic Messages endpoint, so Claude Code,
+Cursor, Cline, OpenCode, and SillyTavern can use it by changing the base URL.
+Pricing is pay-as-you-go in USD per model, up to 70% below official list prices
+([pricing](https://qoraapi.com/pricing)), with a $50 minimum top-up; a $5 trial
+credit is available on request.
+
+Use it when per-token cost on frontier models is the main criterion. It is a
+reseller rather than the official model provider and is not offered in mainland
+China, so verify model coverage, data retention, and availability against your
+workload before moving production traffic.
 
 ## Open-Source And Self-Hosted Gateways
 
