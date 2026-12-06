@@ -42,6 +42,7 @@ This list favors tools that meet at least one of these criteria:
 | Project | Type | Best For |
 | --- | --- | --- |
 | [Hypereal AI](https://hypereal.cloud/?utm_source=github&utm_medium=awesome-list&utm_campaign=openrouter-alternatives&utm_content=comparison-row) | Hosted AI API platform | Developers who want access to LLMs, image generation, and video models through one API key |
+| [MartLLM](https://martllm.com) | Hosted model marketplace | One OpenAI- and Anthropic-compatible key for text, image, video, music and speech models with prepaid, pay-as-you-go billing |
 | [Requesty](https://docs.requesty.ai/) | Hosted model router | A broad hosted catalog with caching, analytics, and optimization |
 | [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | Hosted gateway | Vercel and AI SDK apps that want one endpoint for multiple providers |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Hosted control plane | Teams already using Cloudflare for rate limits, cache, logs, retries, and fallback |
@@ -65,6 +66,21 @@ the models that fit their application.
 Choose Hypereal AI if your app combines language, image, or video workflows and
 you want a single place to manage API access. Check the documentation for the
 request format and capabilities of each model before integrating.
+
+### MartLLM
+
+[MartLLM](https://martllm.com) (formerly UberLLM) is a hosted marketplace API:
+one key works with the OpenAI and Anthropic SDKs at `https://api.martllm.com/v1`
+and reaches 629 models for text, image, video, music and speech. Each request is
+served by a third-party provider for that model and billed what that provider
+charged, from prepaid credit (from $5, card or PayPal, no subscription).
+Requests that fail are not billed, each API key can have its own spending and
+rate limit, and there is an MCP server at `https://api.martllm.com/mcp`.
+
+Caveats: there is no free tier, and because several providers sell each model,
+the price of a call can vary between calls; send a maximum price on a request
+to cap it. Setup guides cover Claude Code, Codex CLI, Cursor, Cline and
+OpenCode in the [docs](https://martllm.com/docs/quickstart).
 
 ### Requesty
 
