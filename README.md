@@ -114,6 +114,12 @@ Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
 
+### ShopAIPro
+
+[ShopAIPro](https://shopaipro.tech/en/codex-ai) offers paid Codex API access
+with prepaid credits. The product page documents configuration for Codex CLI,
+VS Code, and OpenClaw and links to the available credit packages.
+
 ## Open-Source And Self-Hosted Gateways
 
 ### LiteLLM
