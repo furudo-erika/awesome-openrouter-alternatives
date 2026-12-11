@@ -45,6 +45,7 @@ This list favors tools that meet at least one of these criteria:
 | [Requesty](https://docs.requesty.ai/) | Hosted model router | A broad hosted catalog with caching, analytics, and optimization |
 | [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | Hosted gateway | Vercel and AI SDK apps that want one endpoint for multiple providers |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Hosted control plane | Teams already using Cloudflare for rate limits, cache, logs, retries, and fallback |
+| [airub](https://airub.ru/docs) | Hosted gateway | Developers in Russia who want GPT, Claude, Gemini, and Grok on one API key, paid in roubles |
 | [LiteLLM](https://docs.litellm.ai/) | Open-source proxy | Self-hosted OpenAI-compatible routing across many LLM providers |
 | [Portkey AI Gateway](https://portkey.ai/docs/product/ai-gateway) | Hosted and open-source gateway | Production routing, guardrails, virtual keys, budgets, retries, and load balancing |
 | [Helicone AI Gateway](https://docs.helicone.ai/gateway/overview) | Hosted and open-source gateway | Unified routing with observability-first LLM logging |
@@ -113,6 +114,23 @@ OpenRouter.
 Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
+
+### airub
+
+[airub](https://airub.ru/docs) is a hosted API gateway available from Russia.
+One API key covers GPT, Claude, Gemini, Grok, and other models. The base URL is
+`https://api.airub.ru/v1`: it exposes an OpenAI-compatible
+`/v1/chat/completions` endpoint, `/v1/responses` for GPT models, and an Anthropic
+Messages endpoint (`/v1/messages`) for Claude models. Gemini models are also
+available through the native `generateContent` format at
+`https://api.airub.ru/v1beta`. Coding agents and SDKs that accept a custom base
+URL can be pointed at it with a key.
+
+It is a paid hosted service billed in roubles (card, SBP, or bank transfer for
+companies). Documentation is in Russian, and `GET /v1/models` requires a key.
+Use airub if you work from Russia and want several model families on one key
+without a foreign-issued card; check the
+[model list](https://airub.ru/models) for per-model costs before migrating.
 
 ## Open-Source And Self-Hosted Gateways
 
