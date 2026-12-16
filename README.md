@@ -52,6 +52,7 @@ This list favors tools that meet at least one of these criteria:
 | [Together AI](https://togetherai-migration.mintlify.app/docs/openai-api-compatibility) | Direct model provider | Open-source model inference through OpenAI-compatible APIs |
 | [Fireworks AI](https://docs.fireworks.ai/api-reference/post-chatcompletions) | Direct model provider | Fast inference, agent rollouts, open models, and OpenAI-style chat completions |
 | [Groq](https://console.groq.com/docs/openai) | Direct model provider | Very fast hosted inference with mostly OpenAI-compatible clients |
+| [JZS Token](https://jzstoken.com) | Hosted API gateway | Teams that want one prepaid balance and one published per-model price across GPT, Claude, Gemini, Grok, DeepSeek, Qwen and other models |
 
 ## Hosted OpenRouter Alternatives
 
@@ -113,6 +114,12 @@ OpenRouter.
 Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
+
+### JZS Token
+
+[JZS Token](https://jzstoken.com) is a hosted API gateway with OpenAI-compatible Chat Completions and Responses endpoints and an Anthropic-compatible Messages endpoint at `https://jzstoken.com/api/v1`. Its catalog lists 94 models, including text, image and video models, and per-model prices are published on a pricing page and a public JSON endpoint. Billing is prepaid in USD, with a $1.50 minimum top-up and credits that do not expire.
+
+Use JZS Token if you want to keep an OpenAI-compatible client and change mainly the base URL and model ID. Model IDs have no vendor prefix, so OpenRouter IDs such as `anthropic/claude-sonnet-5.5` map to `claude-sonnet-5.5`. Caveats: it does not offer batch routes, OpenRouter-style provider routing preferences, or the long tail of OpenRouter's catalog, and prices are not lower than OpenRouter's for every model, so compare the exact model IDs you use before moving production traffic.
 
 ## Open-Source And Self-Hosted Gateways
 
