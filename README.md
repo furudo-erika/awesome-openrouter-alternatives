@@ -161,6 +161,12 @@ particularly interesting for platform teams that want a single internal LLM
 edge, with app teams calling one endpoint while the infrastructure team manages
 provider routing and policy.
 
+### AI Panel
+
+[AI Panel](https://github.com/ai-dashboad/ai-panel) is an MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) with a React console. It exposes OpenAI-compatible and Anthropic-compatible APIs, with cross-protocol conversion, multi-upstream key pools and automatic failover, per-key RPM/TPM rate limits, and prepaid usage billing.
+
+Use AI Panel when you want to run the gateway yourself and issue metered API keys, with Docker deployment and a web console for upstream channels, keys, and usage.
+
 ## Direct Provider Alternatives
 
 Sometimes you do not need a router. If your workload is mostly one model family,
