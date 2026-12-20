@@ -42,6 +42,7 @@ This list favors tools that meet at least one of these criteria:
 | Project | Type | Best For |
 | --- | --- | --- |
 | [Hypereal AI](https://hypereal.cloud/?utm_source=github&utm_medium=awesome-list&utm_campaign=openrouter-alternatives&utm_content=comparison-row) | Hosted AI API platform | Developers who want access to LLMs, image generation, and video models through one API key |
+| [CLōD](https://clod.io) | Hosted AI API platform | Developers and agents who want one OpenAI-compatible key for text, image, and video models, with a free tier and a remote MCP server |
 | [Requesty](https://docs.requesty.ai/) | Hosted model router | A broad hosted catalog with caching, analytics, and optimization |
 | [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | Hosted gateway | Vercel and AI SDK apps that want one endpoint for multiple providers |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Hosted control plane | Teams already using Cloudflare for rate limits, cache, logs, retries, and fallback |
@@ -65,6 +66,29 @@ the models that fit their application.
 Choose Hypereal AI if your app combines language, image, or video workflows and
 you want a single place to manage API access. Check the documentation for the
 request format and capabilities of each model before integrating.
+
+### CLōD
+
+[CLōD](https://clod.io) is a hosted API from LōD Technologies: one
+OpenAI-compatible key covers text, vision, image, video, speech,
+transcription, and embeddings. Point any OpenAI client at
+`https://api.clod.io/v1` and change the model id. There is also a
+fal-compatible API at `https://api.clod.io/fal`, so existing fal clients can
+keep their code, and a remote MCP server at `https://api.clod.io/mcp` with
+OAuth sign-in or an API key.
+
+Use CLōD if your app or agent needs chat models together with image and video
+generation (for example Seedance 2.5, Kling 4.0, MiniMax H3, and Veo 3.1) on
+one key and one prepaid balance. Sign-up needs no card: free text models get
+50 requests and 200K tokens a day, plus 3 free videos and 5 free images a day.
+Paid usage is pay as you go, with top-ups from $5 and no monthly minimum, and
+each API key can have its own budget.
+
+Caveats: video runs as asynchronous jobs, and select third-party models carry
+a 5% routing fee on top of the provider's rate, while CLōD-hosted
+open-weight models have no routing fee. Model catalog and prices:
+[app.clod.io/models](https://app.clod.io/models) and
+[clod.io/pricing](https://clod.io/pricing).
 
 ### Requesty
 
