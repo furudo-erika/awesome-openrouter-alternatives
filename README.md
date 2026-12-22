@@ -115,6 +115,7 @@ criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
 
 ## Open-Source And Self-Hosted Gateways
+- [Manifest](https://github.com/mnfst/llm-gateway) - Open-source LLM gateway supporting provider API keys, AI subscriptions, and local models with fallback tiers, spending limits per key, and request logging.
 
 ### LiteLLM
 
