@@ -114,6 +114,12 @@ Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
 
+### AzYun
+
+[AzYun](https://www.azyun.com) provides one OpenAI-compatible endpoint for many models (OpenAI, Claude, Gemini and more), with load balancing across upstreams and team collaboration.
+
+Use it when you want to switch or mix models without rewriting your integration. Pricing is pay-as-you-go; new accounts get a one-time $0.10 signup credit, with no ongoing free tier.
+
 ## Open-Source And Self-Hosted Gateways
 
 ### LiteLLM
