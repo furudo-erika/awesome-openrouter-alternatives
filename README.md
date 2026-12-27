@@ -131,18 +131,6 @@ Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
 
-### MartLLM
-
-[MartLLM](https://martllm.com/docs) is a marketplace of third-party model sellers
-behind one OpenAI-compatible endpoint at `https://api.martllm.com/v1`. Several offers
-serve each model and a request is billed the offer that served it; the public,
-no-auth catalogue and live prices are at
-[api.martllm.com/v1/models](https://api.martllm.com/v1/models). There is no monthly
-minimum.
-
-Use MartLLM if you want the OpenAI SDK shape pointed at a marketplace where sellers
-compete per model, and you want prices you can read and check before calling.
-
 ## Open-Source And Self-Hosted Gateways
 
 ### LiteLLM
