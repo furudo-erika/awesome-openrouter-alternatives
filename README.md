@@ -71,7 +71,7 @@ request format and capabilities of each model before integrating.
 
 [MartLLM](https://martllm.com) (formerly UberLLM) is a hosted marketplace API:
 one key works with the OpenAI and Anthropic SDKs at `https://api.martllm.com/v1`
-and reaches 629 models for text, image, video, music and speech. Each request is
+and reaches text, image, video, music and speech models. Each request is
 served by a third-party provider for that model, and the price shown is the
 price you pay for it, from prepaid credit (from $5, card or PayPal, no
 subscription; a top-up fee applies).
