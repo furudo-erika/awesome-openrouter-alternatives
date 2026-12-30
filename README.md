@@ -45,6 +45,7 @@ This list favors tools that meet at least one of these criteria:
 | [Requesty](https://docs.requesty.ai/) | Hosted model router | A broad hosted catalog with caching, analytics, and optimization |
 | [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | Hosted gateway | Vercel and AI SDK apps that want one endpoint for multiple providers |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Hosted control plane | Teams already using Cloudflare for rate limits, cache, logs, retries, and fallback |
+| [Routanta](https://api.opctool.top) | Hosted prepaid gateway | 103 models for bursty usage where subscriptions waste money: Claude ~35% / GPT & Grok flagship ~10% of official pricing, balance never expires, unused refundable |
 | [LiteLLM](https://docs.litellm.ai/) | Open-source proxy | Self-hosted OpenAI-compatible routing across many LLM providers |
 | [Portkey AI Gateway](https://portkey.ai/docs/product/ai-gateway) | Hosted and open-source gateway | Production routing, guardrails, virtual keys, budgets, retries, and load balancing |
 | [Helicone AI Gateway](https://docs.helicone.ai/gateway/overview) | Hosted and open-source gateway | Unified routing with observability-first LLM logging |
@@ -113,6 +114,10 @@ OpenRouter.
 Use it when uptime, governance, and coding-agent integrations are the main
 criteria, and verify model coverage, retention settings, and pricing against
 your own workload before committing production traffic.
+
+### Routanta
+
+[Routanta](https://api.opctool.top) is a hosted prepaid gateway built for bursty, occasional usage: top up from $3, pay per token across 103 text models (Claude, GPT, Gemini, Grok, DeepSeek and more), balance never expires and unused paid balance is refundable. Caveats: small and new (launched December 2026), text models only (no image/video), credits are spent on Routanta only, and it is not affiliated with any model provider. Disclosure: submitted by the operator.
 
 ## Open-Source And Self-Hosted Gateways
 
